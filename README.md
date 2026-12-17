@@ -7,8 +7,18 @@ design tokens, documented and tested in Storybook.
 
 ## Install
 
+The package isn't published to npm yet, so `npm install via-design-system` doesn't work. Until it is, build a
+tarball from a clone of this repository:
+
 ```sh
-npm install via-design-system react react-dom
+npm install
+npm pack    # builds the library, then writes via-design-system-<version>.tgz
+```
+
+Then install it in your app:
+
+```sh
+npm install /path/to/via-design-system-<version>.tgz react react-dom
 ```
 
 React 19 is a peer dependency. Import the stylesheets once, at your app's root:
@@ -53,8 +63,9 @@ Pass your own logo to the header with `<AppHeader logo={<YourLogo />} productNam
 
 ## Documentation
 
-The Storybook is the documentation: every component with its states, keyboard behaviour,
-accessibility notes, patterns and example screens. Run it locally with `npm run storybook`.
+The [Storybook](https://thekaihua.github.io/via-design-system/) is the documentation: every component with its states, keyboard behaviour,
+accessibility notes, patterns and example screens. It is published
+from `main`; run it locally with `npm run storybook`.
 
 ## Develop
 
